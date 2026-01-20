@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakery</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Nav Bar -->
+   <header class="navbar transparent">
+      <div class="container navbar-container">
+        <a href="#home" class="logo">
+          <img class="logo-light" src="images/bakery-light-1.png" alt="Logo-light" />
+          <img class="logo-color" src="images/bakery-color.png" alt="Logo-color" />
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="offer.html">Our Offer</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="dropdown" id="blogDropdown">
+       <a href="#" class="dropbtn" id="blogBtn">Blog</a>
+
+       <ul class="dropdown-menu" id="blogMenu">
+         <li><a href="#">Blog Index</a></li>
+         <li><a href="#">Simple Post</a></li>
+         <li><a href="#">Gallery Post</a></li>
+         <li><a href="#">Basic Post</a></li>
+      </ul>
+   </li>
+
+
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!--Hero section-->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hero-text">Welcome to</p>
+        <h1 class="h1-hero">Family Bakery</h1>
+        <p class="hero-desc">
+          We're the biggest, best equipped and most advanced Bakery in the
+          greater  </br> Los Angeles area.
+        </p>
+        <div class="hero-btns">
+          <a href="#about" class="btn btn-fill">Learn More</a>
+          <a href="#contact" class="btn btn-outline">contact us</a>
+        </div>
+      </div>
+    </section>
+ 
+    <!--About section-->
+    <section class="about-section" id="about">
+      <div class="container about-content">
+        <div class="about-img">
+          <img
+            src="images/alexandru-stavrica-170390-800x760.jpg"
+            alt="Bakery"
+          />
+        </div>
+        <div class="about-text">
+          <h2 class="h2-about">Who we are ?</h2>
+          <p>
+            We have been operating for over 30 years and are Members of The
+            Federation 
+            of Master Builders. We work on projects big and small from small
+            residential extensions 
+            to full house. We are so happy with this theme. Everyday it make our
+            lives better.
+          </p>
+          <div class="about-features">
+            <div class="feature">
+              <div class="icon-circle">
+                <i class="fa-solid fa-leaf"></i>
+                </div>
+                  <p>We care about environment.</p>
+              </div>
+              <div class="feature">
+                <div class="icon-circle">
+                  <i class="fa-solid fa-users"></i>
+                </div>
+                <p>We are trusted by hundreds of clients.</p>
+              </div>
+              <div class="feature"><div class="icon-circle">
+                 <i class="fa-solid fa-heart"></i>
+              </div>
+               <p>Social media loves us!</p>
+              </div>
+              <div class="feature"> <div class="icon-circle">
+                  <i class="fa-solid fa-check"></i>
+             </div>
+               <p>This list is super easy to create.</p>
+             </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--location-->
+    <section class="location-section" id="location">
+        <div class="container location-content">
+            <div class="location-text">
+        <h2 class ="h2-location">Our Location</h2>
+        <p>We have been operating for over 30 years and are Members of The Federation
+            of Master Builders. We work on projects big and small from small residential extensions  
+            to full house. We are so happy with this theme. Everyday it make our lives better.
+
+            Story on projects big and small from small residential extensions to full house. 
+            We are so happy with this theme. Everyday it make our lives better.</p>
+        </div>
+        <div class="location-img">
+            <img src="images/full-2-800x640.jpg" alt="Location Image"/>
+        </div>
+    </section>
+
+   <!-- Baking Section -->
+<section class="baking-section" id="baking-cards">
+  <div class="baking-container">
+     <div class="baking-head">
+    <h2 class="title">Our Baking</h2>
+    <p class="desc">
+      Learn more about them. We have worked truly hard to make them perfect for every use.
+    </p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="images/ben-garratt-134774-600x500.jpg" alt="Fresh Bread" />
+        <h3>Fresh Bread</h3>
+        <p>
+          Proin interdum, ante ut sollicitudin commodo, tellus
+          quam sagittis libero, at semper mauris velit a velit.
+          Phasellus commodo turpis et lacinia posuere.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="images/stas-ovsky-123540-600x500.jpg" alt="Bagels" />
+        <h3>Bagels</h3>
+        <p>
+          Proin interdum, ante ut sollicitudin commodo, tellus
+          quam sagittis libero, at semper mauris velit a velit.
+          Phasellus commodo turpis et lacinia posuere.
+        </p>
+      </div>
+
+      <div class="card">
+        <img src="images/clem-onojeghuo-206832-600x500.jpg" alt="Cookies" />
+        <h3>Cookies</h3>
+        <p>
+          Proin interdum, ante ut sollicitudin commodo, tellus
+          quam sagittis libero, at semper mauris velit a velit.
+          Phasellus commodo turpis et lacinia posuere.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+   <!-- Contact -->
+<section class="contact-section" id="contact">
+  <div class="container contact-content">
+
+    <!-- Left Side -->
+    <div class="contact-left">
+      <h2 class="h2-contact">Contact Information</h2>
+
+      <p class="contact-text">
+        I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet,
+        consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+      </p>
+
+      <p class="contact-subtitle">Our contact details:</p>
+
+      <div class="contact-details">
+        <div class="detail">
+          <span class="icon-circle"><i class="fa-regular fa-map"></i></span>
+          <span>Manchester St 123-78B, Random 713, UK</span>
+        </div>
+
+        <div class="detail">
+          <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+          <span>+46 123 456 789</span>
+        </div>
+
+        <div class="detail">
+          <span class="icon-circle"><i class="fa-solid fa-headphones"></i></span>
+          <span>+37 431 456 789</span>
+        </div>
+
+        <div class="detail">
+          <span class="icon-circle"><i class="fa-regular fa-envelope"></i></span>
+          <span>hello@sitename.com</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="map">
+      <iframe
+        src="https://www.google.com/maps?q=Giza,Egypt&output=embed"
+        loading="lazy"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+  </div>
+</section>
+
+    <!--Footer-->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-col">
+            <h3>About Us</h3>
+            <p> I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet,
+        consectetur. I am text block. Click edit button to change this text.</p>
+         <p>
+        We are the champions! We are the most amazing theme of all time, yeah.
+      </p>
+      </div>
+      <div class="footer-col">
+      <h3>Why we are special?</h3>
+      <ul class="footer-list">
+        <li>Our magical recipe.</li>
+        <li>We care about environment.</li>
+        <li>We are trusted by hundreds of clients.</li>
+        <li>Social media loves us!</li>
+        <li>This list is super easy to create.</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Opening Hours</h3>
+      <ul class="footer-list">
+        <li>Monday 10AM - 9PM</li>
+        <li>Tuesday 10AM - 9PM</li>
+        <li>Wednesday 10AM - 9PM</li>
+        <li>Thursday 10AM - 10PM</li>
+        <li>Friday 10AM - 10PM</li>
+        <li>Weekends 10AM - 11PM</li>
+      </ul>
+    </div>
+     <div class="footer-col">
+      <h3>Contact Details</h3>
+      <ul class="footer-contact">
+        <li><i class="fa-solid fa-location-dot"></i> Manchester Road 123-78B, Silictown</li>
+        <li><i class="fa-solid fa-phone"></i> +46 123 456 789</li>
+        <li><i class="fa-regular fa-envelope"></i> hello@sitename.com</li>
+        <li><i class="fa-solid fa-globe"></i> http://www.sitename.com</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <img src="images/bakery-light-1.png" alt="Bakery Logo" class="footer-logo" />
+    <p>Copyright 2017. All rights reserved.</p>
+
+    <div class="footer-social">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-google-plus-g"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+    </div>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
